@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-20T06:06:41.107Z",
+  "maj": "2026-12-20T12:00:22.470Z",
   "listes": {
     "2": {
       "nom": "PRO : Radar",
@@ -51,7 +51,7 @@
         ]
       ],
       "maj": "2026-08-06T00:00:00.000Z",
-      "alerte": "lecture impossible le 2026-12-20 06:07"
+      "alerte": "lecture impossible le 2026-12-20 12:01"
     },
     "3": {
       "nom": "PRO : Top memecoin",
@@ -87,7 +87,7 @@
         ]
       ],
       "maj": "2026-08-06T00:00:00.000Z",
-      "alerte": "lecture impossible le 2026-12-20 06:09"
+      "alerte": "lecture impossible le 2026-12-20 12:02"
     }
   }
 }
